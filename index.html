@@ -23,8 +23,8 @@
 </div>
 <main>
   <section class="hero">
-    <picture class="bg"><source media="(max-width:480px)" srcset="img/hero-s.webp"><img src="img/hero.webp" width="1072" height="1660" alt="" fetchpriority="high"></picture>
-    <img class="side" src="img/dj.webp" width="720" height="1080" alt="" loading="lazy">
+    <div class="bg"><img src="img/hero.webp" width="642" height="800" alt="" fetchpriority="high"></div>
+    <img class="side" src="img/dj.webp" width="639" height="800" alt="" loading="lazy">
     <div class="wrap">
       <h1><img src="img/logo.webp" width="567" height="489" alt="MelomaniA"></h1>
       <p class="lead" data-t="lead"></p>
@@ -38,7 +38,6 @@
   <section class="about wrap">
     <h2 data-t="aboutH"></h2>
     <p data-t="about"></p>
-    <ul class="genres"><li>House</li><li>Tech</li><li>Indie</li><li>Techno</li></ul>
   </section>
   <section class="wrap" id="events" data-needs-event>
     <h2 data-t="eventsH"></h2>
@@ -47,19 +46,24 @@
   <section class="wrap">
     <h2 data-t="galleryH"></h2>
     <div class="shots">
-      <img src="img/p1.webp" srcset="img/p1-s.webp 560w, img/p1.webp 900w" sizes="(min-width:760px) 355px, 47vw" width="720" height="960" loading="lazy" alt="" data-alt="0">
-      <img src="img/p2.webp" srcset="img/p2-s.webp 560w, img/p2.webp 900w" sizes="(min-width:760px) 355px, 47vw" width="720" height="960" loading="lazy" alt="" data-alt="1">
-      <img src="img/p3.webp" srcset="img/p3-s.webp 560w, img/p3.webp 720w" sizes="(min-width:760px) 355px, 47vw" width="720" height="960" loading="lazy" alt="" data-alt="2">
-      <img src="img/p4.webp" srcset="img/p4-s.webp 560w, img/p4.webp 720w" sizes="(min-width:760px) 355px, 47vw" width="720" height="960" loading="lazy" alt="" data-alt="3">
-      <img src="img/p5.webp" srcset="img/p5-s.webp 560w, img/p5.webp 720w" sizes="(min-width:760px) 355px, 47vw" width="720" height="960" loading="lazy" alt="" data-alt="4">
-      <img src="img/p6.webp" srcset="img/p6-s.webp 560w, img/p6.webp 900w" sizes="(min-width:760px) 355px, 47vw" width="720" height="960" loading="lazy" alt="" data-alt="5">
+      <img src="img/p1.webp" width="800" height="533" loading="lazy" alt="" data-alt="0">
+      <img src="img/p2.webp" width="800" height="533" loading="lazy" alt="" data-alt="1">
+      <img src="img/p3.webp" width="800" height="533" loading="lazy" alt="" data-alt="2">
+      <img src="img/p4.webp" width="800" height="533" loading="lazy" alt="" data-alt="3">
+      <img src="img/p5.webp" width="800" height="533" loading="lazy" alt="" data-alt="4">
+      <img src="img/p6.webp" width="800" height="533" loading="lazy" alt="" data-alt="5">
     </div>
   </section>
   <section class="forms wrap">
     <form id="book">
       <h2 data-t="bookH"></h2>
-      <fieldset><legend data-t="date"></legend><div class="days"></div>
-        <input type="date" name="date" id="date" hidden></fieldset>
+      <div class="date">
+        <button type="button" id="dateBtn" aria-expanded="false" aria-controls="cal"><span data-t="date"></span><b></b></button>
+        <div id="cal" hidden>
+          <div class="calHead"><button type="button" data-m="-1">‹</button><strong aria-live="polite"></strong><button type="button" data-m="1">›</button></div>
+          <div class="grid"></div>
+        </div>
+      </div>
       <div class="row"><span id="gl" data-t="guests"></span>
         <div class="step" role="group" aria-labelledby="gl"><button type="button" data-d="-1" data-l="less">−</button><input id="gln" name="n" type="number" inputmode="numeric" min="1" max="100" value="2" required aria-labelledby="gl"><button type="button" data-d="1" data-l="more">+</button></div></div>
       <button class="btn" data-t="sendBook"></button>

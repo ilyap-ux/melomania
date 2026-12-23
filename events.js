@@ -4,7 +4,7 @@ window.EVENTS = [
   {
     date: "2026-12-31",
     time: "21:00",
-    image: "img/ny.webp",
+    image: "img/masks.webp",
     title: { ru: "Новогодний маскарад", en: "New Year Masquerade" },
     text: {
       ru: "Два танцпола, шесть диджеев, кавер-группа, ведущий, Дед Мороз и Снегурочка. Новогодний фейерверк с 27 этажа.",

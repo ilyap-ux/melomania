@@ -2,94 +2,11 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>MelomaniA | Вечеринки в Нячанге</title>
-<meta name="description" content="Вечеринки на крыше в Нячанге. The Balcony, 27 этаж, Boton Blue Hotel.">
-<meta name="theme-color" content="#0a0708">
-<meta property="og:type" content="website">
-<meta property="og:title" content="MelomaniA | Вечеринки в Нячанге">
-<meta property="og:description" content="Вечеринки на крыше в Нячанге. The Balcony, 27 этаж, Boton Blue Hotel.">
-<meta property="og:url" content="https://ilyap-ux.github.io/melomania/">
-<meta property="og:image" content="https://ilyap-ux.github.io/melomania/img/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/icon.png">
-<link rel="apple-touch-icon" href="img/icon.png">
-<link rel="preload" href="fonts/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MelomaniA</title>
+<link rel="canonical" href="https://melomania-nt.github.io/">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://melomania-nt.github.io/">
 </head>
-<body>
-<div class="lang" role="group" aria-label="Язык / Language">
-  <button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button>
-</div>
-<main>
-  <section class="hero">
-    <div class="bg"><img src="img/hero.webp" width="642" height="800" alt="" fetchpriority="high"></div>
-    <img class="side" src="img/dj.webp" width="639" height="800" alt="" loading="lazy">
-    <div class="wrap">
-      <h1><img src="img/logo.webp" width="567" height="489" alt="MelomaniA"></h1>
-      <p class="lead" data-t="lead"></p>
-      <p class="kicker" data-t="kicker"></p>
-      <div class="cta">
-        <a class="btn" href="#book" data-t="ctaBook"></a>
-        <a class="btn ghost" href="#tickets" data-t="ctaTickets" data-needs-event></a>
-      </div>
-    </div>
-  </section>
-  <section class="about wrap">
-    <h2 data-t="aboutH"></h2>
-    <p data-t="about"></p>
-  </section>
-  <section class="wrap" id="events" data-needs-event>
-    <h2 data-t="eventsH"></h2>
-    <div id="eventList"></div>
-  </section>
-  <section class="wrap">
-    <h2 data-t="galleryH"></h2>
-    <div class="shots">
-      <img src="img/p1.webp" width="800" height="533" loading="lazy" alt="" data-alt="0">
-      <img src="img/p2.webp" width="800" height="533" loading="lazy" alt="" data-alt="1">
-      <img src="img/p3.webp" width="800" height="533" loading="lazy" alt="" data-alt="2">
-      <img src="img/p4.webp" width="800" height="533" loading="lazy" alt="" data-alt="3">
-      <img src="img/p5.webp" width="800" height="533" loading="lazy" alt="" data-alt="4">
-      <img src="img/p6.webp" width="800" height="533" loading="lazy" alt="" data-alt="5">
-    </div>
-  </section>
-  <section class="forms wrap">
-    <form id="book">
-      <h2 data-t="bookH"></h2>
-      <div class="date">
-        <button type="button" id="dateBtn" aria-expanded="false" aria-controls="cal"><span data-t="date"></span><b></b></button>
-        <div id="cal" hidden>
-          <div class="calHead"><button type="button" data-m="-1">‹</button><strong aria-live="polite"></strong><button type="button" data-m="1">›</button></div>
-          <div class="grid"></div>
-        </div>
-      </div>
-      <div class="row"><span id="gl" data-t="guests"></span>
-        <div class="step" role="group" aria-labelledby="gl"><button type="button" data-d="-1" data-l="less">−</button><input id="gln" name="n" type="number" inputmode="numeric" min="1" max="100" value="2" required aria-labelledby="gl"><button type="button" data-d="1" data-l="more">+</button></div></div>
-      <button class="btn" data-t="sendBook"></button>
-    </form>
-    <form id="tickets" data-needs-event>
-      <h2 data-t="ticketsH"></h2>
-      <fieldset><legend data-t="event"></legend><div class="opts" id="evOpts"></div></fieldset>
-      <fieldset><legend data-t="type"></legend><div class="opts" id="tyOpts"></div></fieldset>
-      <div class="row"><span id="ql" data-t="qty"></span>
-        <div class="step" role="group" aria-labelledby="ql"><button type="button" data-d="-1" data-l="less">−</button><input id="qln" name="n" type="number" inputmode="numeric" min="1" max="100" value="1" required aria-labelledby="ql"><button type="button" data-d="1" data-l="more">+</button></div></div>
-      <p class="total"><span data-t="total"></span> <output id="total"></output></p>
-      <button class="btn" data-t="sendTix"></button>
-    </form>
-  </section>
-</main>
-<footer><div class="wrap">
-  <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Boton+Blue+Hotel+Nha+Trang" data-t="place"></a></p>
-  <nav>
-    <a href="https://t.me/MelomaniA_NT">Telegram</a>
-    <a href="https://t.me/MelomaniaMusicNT" data-t="chat"></a>
-    <a href="https://instagram.com/melomania_officialy">Instagram</a>
-    <a href="https://soundcloud.com/melomaniamusic_nt">SoundCloud</a>
-    <a href="https://youtube.com/@melomaniamusicnt">YouTube</a>
-  </nav>
-</div></footer>
-<script src="events.js"></script>
-<script src="app.js"></script>
-</body>
+<body><p>Сайт переехал: <a href="https://melomania-nt.github.io/">melomania-nt.github.io</a></p></body>
 </html>
